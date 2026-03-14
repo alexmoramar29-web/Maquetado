@@ -1,0 +1,84 @@
+body {
+    background: linear-gradient(85deg, #eaeff2 0%, #cbd5e1 100%);
+    min-height: 100vh;
+    margin: 0;
+}
+
+h1#Titulo {
+    font-weight: revert;
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    color: #2c3e50; 
+    border-radius: 40px;
+    width: 100%; 
+    max-width: 350px; 
+    min-height: 60px; 
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    border: 5px solid #2c3e50;
+}
+
+a#QuienSoy {
+    border: 3px solid #1e293b;
+    font-weight: bold;
+    font-size: clamp(35px, 5vw, 62px); 
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 37px;
+    text-decoration: none;
+    padding: 40px;
+    margin: 10px; 
+    width: 100%; 
+    max-width: 400px; 
+}
+h1#Titulo:hover{
+    border-color: #2c3e50;;
+    box-shadow: 0 0 15px rgba(52, 159, 219, 0.4);
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.02);
+}
+a#Horario:hover, a#Curriculum:hover, a#QuienSoy:hover{
+    background-color: #34495e; 
+    transform: translateY(-3px); 
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2); 
+}
+a#Horario:active, a#Curriculum:active, a#QuienSoy:active{
+    transform: translateY(1px) scale(0.98); 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+}
+
+
+a#Horario {
+    border: 3px solid #1e293b;
+    font-weight: bold;
+    font-size: clamp(35px, 5vw, 57px); 
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 37px;
+    text-decoration: none;
+    padding: 40px; 
+    margin: 10px; 
+    width: 100%;
+    max-width: 400px;
+}
+
+a#Curriculum {
+    border: 3px solid #1e293b;
+    font-weight: bold;
+    font-size: clamp(35px, 5vw, 60px); 
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 37px;
+    text-decoration: none;
+    padding: 40px; 
+    margin: 10px; 
+    width: 100%;
+    max-width: 400px;
+}
+

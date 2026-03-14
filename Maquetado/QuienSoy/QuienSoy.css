@@ -1,0 +1,99 @@
+body {
+    background: linear-gradient(85deg, #eaeff2 0%, #cbd5e1 100%);
+    min-height: 100vh; 
+    margin: 0;
+    padding: 50px 15px; 
+}
+
+div.Padre {
+    justify-content: space-around;
+    display: flex;
+    background: #ffffff; 
+    width: 100%; 
+    max-width: 700px; 
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; 
+    border-radius: 30px;
+    margin: 0 auto; 
+    border: 5px solid #2c3e50; 
+    position: relative;
+}
+a#Btn {
+    border: 3px solid #1e293b;
+    font-weight: bold;
+    font-size: 17px;
+    background-color: #2c3e50; 
+    text-align: center;
+    border-radius: 20px;
+    text-decoration: none;
+    padding: 7px 20px; 
+    color: #ffffff; 
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+a#Btn:hover {
+    background-color: #34495e; 
+    transform: translateY(-3px); 
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2); 
+}
+a#Btn:active {
+    transform: translateY(1px) scale(0.98); 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+}
+h1#Titulo, h3#Subtitulo, p#Texto, h4#Subtitulo2 {
+    transition: all 0.3s ease-in-out;
+}
+
+
+h1#Titulo:hover, h3#Subtitulo:hover, p#Texto:hover, h4#Subtitulo2:hover {
+    border-color: #3498db; 
+    box-shadow: 0 0 15px rgba(52, 152, 219, 0.4);
+    transform: scale(1.02); 
+}
+
+
+h1#Titulo {
+    color: #ffffff;
+    border: 3px solid #1e293b;
+    border-radius: 25px;
+    padding: 7px 20px;
+    background: #2c3e50; 
+}
+
+h3#Subtitulo {
+    color: #1e293b;
+    border: 3px solid #2c3e50;
+    border-radius: 25px;
+    padding: 7px 20px;
+    background: #e2e8f0; 
+}
+
+p#Texto {
+    color: #1e293b;
+    border: 3px solid #2c3e50;
+    border-radius: 25px;
+    padding: 15px;
+    background: #ffffff; 
+    width: 100%; 
+    font-size: 20px;
+}
+
+h4#Subtitulo2 {
+    color: #ffffff;
+    border: 3px solid #1e293b;
+    border-radius: 23px;
+    padding: 8px 15px; 
+    background: #64748b; 
+    font-size: 20px;
+    margin-top: 0px;
+}
+
+img#Imagen {
+    border-radius: 15px;
+    border: solid 3px #2c3e50;
+    width: 250px;
+    max-width: 100%; 
+    height: auto; 
+}

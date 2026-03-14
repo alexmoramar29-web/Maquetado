@@ -1,0 +1,120 @@
+body {
+    background: #eaeff2; 
+}
+
+img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: solid 4px #ffffff; 
+}
+
+div.Padre {
+    background: #ffffff;
+    padding: 0; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+    border-radius: 10px; 
+    overflow: hidden; 
+    max-width: 900px;
+    margin: 30px auto; 
+}
+
+h1#Titulo {
+    display: flex;
+    padding: 12px;
+    background: #ffffff; 
+    color: #2c3e50; 
+    border-bottom: 2px solid #e2e8f0; 
+    justify-content: center;
+    margin: 0; 
+}
+img:hover, li.LI1:hover{
+    border-color: #2c3e50;;
+    box-shadow: 0 0 15px rgba(52, 159, 219, 0.4);
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.02);
+
+}
+ a#Menu:hover{
+    border-color: #2c3e50;;
+    box-shadow: 0 0 15px rgba(52, 159, 219, 0.4);
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.02);
+
+ }
+ div.DatosAcademicos:hover, div.Informacion:hover, div.voluntariado:hover, div.Intereses:hover{
+        border-color: #2c3e50;;
+    box-shadow: 0 0 15px rgba(52, 159, 219, 0.4);
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.02);
+ }
+a#Menu {
+    font-weight: bold;
+    font-size: 17px;
+    background-color: #f8fafc;
+    color: #64748b;
+    text-align: center;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+nav.Lateral {
+    background: #2c3e50; 
+    color: #ffffff; 
+}
+
+div.Listado {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    border-top: solid 1px #475569; 
+}
+
+div.Textos {
+    display: flex;
+    flex-direction: column; 
+}
+
+div.ListaExtracto {
+    list-style-type: none;
+}
+
+li.LI1 {
+    border: 1px solid #e2e8f0; 
+    padding: 15px; 
+    background: #f8fafc; 
+    color: #334155;
+    border-radius: 6px; 
+    margin-bottom: 10px;
+}
+
+h3#EX1 {
+    background: #ffffff;
+    color: #2c3e50;
+    font-size: 20px;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    border-bottom: 2px solid #2c3e50; 
+    margin-bottom: 15px;
+}
+
+div.Textos2 {
+    background: #ffffff; 
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.DatosAcademicos, .Informacion, .voluntariado, .Intereses {
+    border: 1px solid #e2e8f0; 
+    background: #f8fafc; 
+    border-radius: 6px; 
+    color: #334155;
+    padding: 15px;
+    width: 100%; 
+}
